@@ -1,5 +1,7 @@
 # ⚙️ Bearing Fault Diagnosis — ML-Based Industrial Equipment Health Monitoring with Cross-Load Generalization
 
+Launch Jupyter from the project root to read the included MAT files in `data/`. Set `BEARING_DATA_DIR` before running the notebooks to use another folder. Colab users can mount their own drive and point this variable at their data.
+
 > Vibration signal → ML classifier identifies bearing health state (normal, inner race fault, outer race fault, ball fault) — validated across different operating load conditions on the CWRU dataset.
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)
